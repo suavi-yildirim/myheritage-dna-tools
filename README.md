@@ -23,7 +23,7 @@ What you can do with it:
 Python 3.9 or newer. The only required dependency is `numpy` (used by `roh`).
 
 ```bash
-git clone https://github.com/<you>/myheritage-dna-tools.git
+git clone https://github.com/suavi-yildirim/myheritage-dna-tools.git
 cd myheritage-dna-tools
 python3 -m pip install -e .
 ```
