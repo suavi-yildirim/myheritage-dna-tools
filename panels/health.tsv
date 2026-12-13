@@ -1,0 +1,38 @@
+# Common-disease associations from GWAS. Effects are small unless noted; risk is a probability, not a fate.
+rsid	gene	topic	other_allele	effect_allele	note
+rs7903146	TCF7L2	Type 2 diabetes	C	T	strongest common T2D signal, ~1.4x per copy
+rs13266634	SLC30A8	Type 2 diabetes	T	C	small effect
+rs5219	KCNJ11 E23K	Type 2 diabetes	C	T	small effect
+rs1801282	PPARG P12A	Type 2 diabetes	G	C	small effect (Pro12 allele)
+rs7756992	CDKAL1	Type 2 diabetes	A	G	small effect
+rs10811661	CDKN2A/B	Type 2 diabetes	C	T	small effect
+rs4402960	IGF2BP2	Type 2 diabetes	G	T	small effect
+rs10757278	9p21	Coronary artery disease	A	G	~1.2-1.3x per copy; about half of people carry one copy
+rs1333049	9p21	Coronary artery disease	G	C	same signal as rs10757278
+rs10455872	LPA	High lipoprotein(a)	A	G	raises Lp(a); a one-time Lp(a) blood test is the real check
+rs3798220	LPA I4399M	High lipoprotein(a)	T	C	raises Lp(a)
+rs2200733	PITX2 (4q25)	Atrial fibrillation	C	T	~1.7x per copy
+rs2187668	HLA-DQ2.5 tag	Coeliac disease	C	T	tag SNP; almost all coeliac patients carry DQ2 or DQ8
+rs7454108	HLA-DQ8 tag	Coeliac disease	T	C	tag SNP
+rs4349859	HLA-B27 tag	Ankylosing spondylitis	G	A	tag SNP for HLA-B27
+rs116488202	HLA-B27 tag	Ankylosing spondylitis	C	T	tag SNP for HLA-B27
+rs3135388	HLA-DRB1*15:01 tag	Multiple sclerosis	G	A	~3x per copy
+rs10484554	HLA-C*06:02 tag	Psoriasis	C	T	strongest psoriasis signal; most carriers never develop it
+rs12191877	HLA-C*06:02 tag	Psoriasis	C	T	second tag for the same allele
+rs2476601	PTPN22 R620W	Rheumatoid arthritis / type 1 diabetes	G	A	~1.8x per copy
+rs2066844	NOD2 R702W	Crohn's disease	C	T	~2x per copy
+rs11209026	IL23R R381Q	Crohn's disease / psoriasis	G	A	effect allele A is PROTECTIVE
+rs3184504	SH2B3	Coeliac / type 1 diabetes / blood pressure	C	T	small effect, very common
+rs6983267	8q24	Colorectal / prostate cancer	T	G	~1.2x per copy, very common
+rs16901979	8q24	Prostate cancer	C	A	~1.5x per copy
+rs16969968	CHRNA5 D398N	Smoking quantity / lung cancer	G	A	relevant mainly for smokers
+rs3825942	LOXL1 G153D	Exfoliation glaucoma	A	G	G is the risk allele but very common; A is protective
+rs6733839	BIN1	Alzheimer's disease	C	T	~1.2x per copy
+rs11136000	CLU	Alzheimer's disease	T	C	~1.1x per copy, very common
+rs769449	APOE region (e4 proxy)	Alzheimer's disease	G	A	A tags APOE e4 when rs429358 is missing
+rs4420638	APOC1 (e4 proxy)	Alzheimer's disease	A	G	G tags APOE e4 (weaker proxy)
+rs12979860	IFNL3 (IL28B)	Hepatitis C clearance	T	C	effect allele C is FAVOURABLE (spontaneous clearance)
+rs1061170	CFH Y402H	Age-related macular degeneration	T	C	~2.5x per copy
+rs10490924	ARMS2 A69S	Age-related macular degeneration	G	T	~2.5x per copy
+rs9939609	FTO	Obesity	T	A	homozygotes ~3 kg heavier on average
+rs2231142	ABCG2 Q141K	Gout / uric acid	G	T	also affects rosuvastatin and allopurinol response

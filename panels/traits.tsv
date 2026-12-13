@@ -1,0 +1,29 @@
+# Visible and everyday traits. Fun, not medical.
+rsid	gene	topic	other_allele	effect_allele	note
+rs12913832	HERC2	Eye colour	A	G	GG = usually blue; AG/AA = usually brown or hazel
+rs1426654	SLC24A5 A111T	Skin pigmentation	G	A	A = lighter-skin allele, near-fixed in Europe
+rs16891982	SLC45A2 L374F	Skin pigmentation	C	G	G = lighter-skin allele
+rs1805007	MC1R R151C	Red hair / freckles	C	T	strong red-hair variant
+rs1805008	MC1R R160W	Red hair / freckles	C	T	strong red-hair variant
+rs1805009	MC1R D294H	Red hair / freckles	G	C	strong red-hair variant
+rs1805006	MC1R D84E	Red hair / freckles	C	A	strong red-hair variant
+rs11547464	MC1R R142H	Red hair / freckles	G	A	strong red-hair variant
+rs2228479	MC1R V92M	Red hair / freckles	G	A	weak variant
+rs1110400	MC1R I155T	Red hair / freckles	T	C	rare variant
+rs3827760	EDAR V370A	Thick straight hair	A	G	G common in East Asia and the Americas
+rs17822931	ABCC11	Earwax type	C	T	TT = dry earwax, less body odour
+rs4988235	LCT -13910	Lactase persistence	G	A	A (dominant) = can digest milk as an adult
+rs762551	CYP1A2	Caffeine metabolism	C	A	AA = fast metaboliser
+rs713598	TAS2R38 A49P	Bitter taste (PTC)	C	G	G = taster allele (PAV haplotype)
+rs1726866	TAS2R38 V262A	Bitter taste (PTC)	A	G	G = taster allele
+rs10246939	TAS2R38 I296V	Bitter taste (PTC)	T	C	C = taster allele
+rs671	ALDH2*2	Alcohol flush	G	A	A = East Asian flush
+rs1229984	ADH1B*2	Alcohol metabolism	C	T	T = fast alcohol breakdown
+rs2814778	ACKR1 (Duffy)	Duffy-null blood group	T	C	CC = Duffy-null, protects from P. vivax malaria
+rs505922	ABO	Blood group O (proxy)	C	T	TT = likely group O; not definitive
+rs1815739	ACTN3 R577X	Muscle fibre type	C	T	TT = no alpha-actinin-3 in fast fibres
+rs4680	COMT V158M	COMT enzyme activity	G	A	A = lower activity
+rs2282679	GC	Vitamin D level	T	G	G associated with lower vitamin D
+rs12785878	DHCR7	Vitamin D level	T	G	associated with vitamin D level
+rs602662	FUT2	Vitamin B12 level	G	A	A (non-secretor) associated with higher B12
+rs1801198	TCN2 P259R	Vitamin B12 transport	C	G	associated with B12 transport

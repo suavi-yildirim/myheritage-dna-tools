@@ -1,0 +1,22 @@
+# Single variants with clinical meaning. MyHeritage removes many of them from the export: 'not on chip' is common.
+# Array calls of rare variants are often wrong (Weedon et al., BMJ 2021). Confirm any finding with a clinical test.
+rsid	gene	topic	other_allele	effect_allele	note
+rs429358	APOE	APOE e4 marker	T	C	usually removed by MyHeritage; see APOE proxies in health.tsv
+rs7412	APOE	APOE e2 marker	C	T	e2 is protective for Alzheimer's
+rs1800562	HFE C282Y	Hereditary haemochromatosis	G	A	two copies = main genetic cause
+rs1799945	HFE H63D	Hereditary haemochromatosis (mild)	C	G	low penetrance
+rs6025	F5 Leiden	Inherited thrombophilia	C	T	venous clot risk, relevant for oestrogen pills
+rs1799963	F2 G20210A	Inherited thrombophilia	G	A	venous clot risk
+rs1801133	MTHFR C677T	MTHFR	G	A	routine testing not recommended
+rs1801131	MTHFR A1298C	MTHFR	T	G	no clinical significance
+rs334	HBB E6V (HbS)	Sickle cell trait	T	A	carrier test
+rs33930165	HBB E6K (HbC)	Haemoglobin C trait	C	T	carrier test
+rs28929474	SERPINA1 Z	Alpha-1 antitrypsin deficiency	C	T	carrier test
+rs17580	SERPINA1 S	Alpha-1 antitrypsin deficiency	T	A	carrier test
+rs61752717	MEFV M694V	Familial Mediterranean fever	T	C	most common severe FMF variant
+rs28940580	MEFV M680I	Familial Mediterranean fever	C	T	FMF variant
+rs28940578	MEFV M694I	Familial Mediterranean fever	C	T	FMF variant
+rs28940579	MEFV V726A	Familial Mediterranean fever	A	G	FMF variant
+rs3743930	MEFV E148Q	Familial Mediterranean fever	C	G	low penetrance
+rs5030868	G6PD Mediterranean	G6PD deficiency (X-linked)	G	A	favism; X-linked
+rs1050828	G6PD A-	G6PD deficiency (X-linked)	C	T	X-linked

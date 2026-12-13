@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myheritage-dna-tools"
+version = "0.1.0"
+description = "Offline tools for exploring a MyHeritage raw DNA export: ROH, SNP panels, Y haplogroup, PharmCAT and ClinVar."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["mhdna"]

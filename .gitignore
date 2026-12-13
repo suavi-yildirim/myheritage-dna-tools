@@ -1,0 +1,22 @@
+# Never commit genetic data
+*.csv
+*.csv.gz
+*.zip
+*.vcf
+*.vcf.gz
+*.vcf.bgz
+*.bgz
+*.tbi
+*.genos.txt
+*.jar
+data/
+out/
+# synthetic examples are generated on demand
+examples/*
+!examples/README.md
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store

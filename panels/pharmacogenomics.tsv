@@ -1,0 +1,17 @@
+# Drug-gene markers. For a real report use PharmCAT (see mhdna.pharmcat_vcf). Never change a medication on your own.
+rsid	gene	topic	other_allele	effect_allele	note
+rs4244285	CYP2C19*2	Clopidogrel, PPIs, SSRIs	G	A	loss of function
+rs4986893	CYP2C19*3	Clopidogrel, PPIs, SSRIs	G	A	loss of function
+rs12248560	CYP2C19*17	Clopidogrel, PPIs, SSRIs	C	T	increased function
+rs1799853	CYP2C9*2	Warfarin, phenytoin, NSAIDs	C	T	reduced function
+rs1057910	CYP2C9*3	Warfarin, phenytoin, NSAIDs	A	C	reduced function (stronger than *2)
+rs9923231	VKORC1 -1639G>A	Warfarin sensitivity	C	T	T (= -1639A) lowers the warfarin dose needed
+rs9934438	VKORC1 1173C>T	Warfarin sensitivity	G	A	strong proxy for rs9923231 when that is missing
+rs2108622	CYP4F2*3	Warfarin (small effect)	C	T	slightly higher dose needed
+rs776746	CYP3A5*3	Tacrolimus	T	C	C = *3 (non-expressor); the reference genome carries *3
+rs4149056	SLCO1B1*5	Simvastatin myopathy	T	C	C raises muscle side-effect risk
+rs1142345	TPMT*3C	Azathioprine, mercaptopurine	T	C	reduced function
+rs1800460	TPMT*3B	Azathioprine, mercaptopurine	C	T	reduced function
+rs3918290	DPYD*2A	Fluorouracil, capecitabine	C	T	severe toxicity risk
+rs887829	UGT1A1*80	Irinotecan, Gilbert syndrome	C	T	proxy for UGT1A1*28
+rs2395029	HCP5 (HLA-B*57:01 tag)	Abacavir hypersensitivity	T	G	tag SNP; clinical HLA typing required
